@@ -22,3 +22,9 @@ The script performs:
 - Libraries:
   
       pip install pandas scikit-learn imblearn matplotlib seaborn
+
+## How to Run
+
+- Download the creditcard.csv dataset (from Kaggle)
+- link: https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+  
